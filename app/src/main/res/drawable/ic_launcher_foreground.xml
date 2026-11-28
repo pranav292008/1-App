@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold open book + academic vault mark centered within 66dp safe zone (21..87) -->
+    <!-- Left book page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,38 C34,35 44,36 52,41 L52,73 C44,68 34,67 26,70 Z" />
+    <!-- Right book page -->
+    <path
+        android:fillColor="#E0E7FF"
+        android:pathData="M82,38 C74,35 64,36 56,41 L56,73 C64,68 74,67 82,70 Z" />
+    <!-- Book spine base ribbon -->
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M52,41 L56,41 L56,75 L52,75 Z" />
+    <!-- Bottom binding arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,72 C34,69 44,70 54,75 C64,70 74,69 84,72 L84,76 C74,73 64,74 54,79 C44,74 34,73 24,76 Z" />
+    <!-- Golden academic star / mastery badge above book -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,23 L57.1,29.5 L64.2,30.4 L59,35.3 L60.3,42.3 L54,38.9 L47.7,42.3 L49,35.3 L43.8,30.4 L50.9,29.5 Z" />
+</vector>

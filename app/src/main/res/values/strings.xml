@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HSC PYQ Vault</string>
+    <string name="app_subtitle">Maharashtra Board • 2022–2026</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_downloads">Windows &amp; Sync</string>
+    <string name="search_placeholder">Search chapters, formulas, or PYQs…</string>
+    <string name="cd_search">Search PYQs and chapters</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_save_chapter">Toggle save chapter</string>
+    <string name="cd_complete_chapter">Toggle chapter completion</string>
+    <string name="cd_download_pdf">Download 5-year PDF booklet</string>
+    <string name="cd_download_windows">Download Windows desktop package</string>
+</resources>
